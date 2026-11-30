@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Game Portal — каталог браузерных игр.">
+  <title>PLAYROOM — игровой портал</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="PLAYROOM — главная"><span class="brand-mark">P</span> PLAYROOM<span class="brand-dot">.</span></a>
+    <div class="topbar-note"><span class="live-dot"></span> БРАУЗЕРНЫЕ ИГРЫ</div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>01</span> ТВОЯ СЛЕДУЮЩАЯ ИГРА</p>
+        <h1 id="hero-title">Маленькая<br>пауза. <em>Большая</em><br>игра.</h1>
+        <p class="hero-description">Выбирай игру по настроению и запускай прямо здесь. Без установок и лишних вкладок.</p>
+        <a class="text-link" href="#games">СМОТРЕТЬ ИГРЫ <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div><div class="art-block block-a"></div><div class="art-block block-b"></div><div class="art-block block-c"></div>
+        <div class="art-label">PLAY<br>YOUR<br>WAY<span>✳</span></div>
+        <div class="art-caption">NO DOWNLOAD<br>JUST PLAY <span>↗</span></div>
+      </div>
+    </section>
+
+    <section class="catalog" id="games" aria-labelledby="catalog-title">
+      <div class="section-heading"><div><p class="eyebrow"><span>02</span> КОЛЛЕКЦИЯ</p><h2 id="catalog-title">Выбирай свою</h2></div><p class="game-count"><span id="game-count">02</span> ИГРЫ</p></div>
+      <div class="game-grid" id="game-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <section class="player" id="player" aria-label="Игровой экран" hidden>
+    <div class="player-bar">
+      <button class="back-button" id="back-button" type="button"><span>←</span> КАТАЛОГ</button>
+      <div class="player-title"><span class="live-dot"></span><span id="playing-title">ИГРА</span></div>
+      <button class="fullscreen-button" id="fullscreen-button" type="button"><span>⛶</span> ПОЛНЫЙ ЭКРАН</button>
+    </div>
+    <div class="game-stage" id="game-stage">
+      <div class="loading" id="loading"><span class="loader"></span><span>ЗАГРУЖАЕМ ИГРУ</span></div>
+    </div>
+  </section>
+
+  <footer><a class="brand footer-brand" href="./"><span class="brand-mark">P</span> PLAYROOM<span class="brand-dot">.</span></a><span>СОБРАНО ДЛЯ ХОРОШИХ ПАУЗ</span><span>© 2026</span></footer>
+</body>
+</html>
