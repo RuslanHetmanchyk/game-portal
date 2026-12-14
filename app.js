@@ -1,7 +1,17 @@
-// Add a game by adding an object here and placing its launch page under games/.
+// Add games here. Each game owns its reference resolution and optional size limits.
 const games = [
-  { id: 'farm', name: 'Farm Game', category: 'CASUAL · SIMULATION', description: 'Немного солнца, свежий урожай и своя уютная ферма. Загляни на минутку — останься на весь сезон.', image: './assets/farm.svg', url: './games/farm/', imageAlt: 'Иллюстрация фермы на закате' },
-  { id: 'hexa-sort', name: 'Hexa Sort', category: 'PUZZLE · STRATEGY', description: 'Собирай цветные шестиугольники в стопки, находи совпадения и освобождай игровое поле.', image: './assets/hexa-sort.svg', url: './games/hexa-sort/', imageAlt: 'Цветные шестиугольники' }
+  {
+    id: 'farm', name: 'Farm Game', category: 'CASUAL · SIMULATION',
+    description: 'Немного солнца, свежий урожай и своя уютная ферма. Загляни на минутку — останься на весь сезон.',
+    image: './assets/farm.svg', url: './games/farm/', imageAlt: 'Иллюстрация фермы на закате',
+    display: { referenceWidth: 960, referenceHeight: 600, maxWidth: null, maxHeight: null, fitMode: 'contain' }
+  },
+  {
+    id: 'hexa-sort', name: 'Hexa Sort', category: 'PUZZLE · STRATEGY',
+    description: 'Собирай цветные шестиугольники в стопки, находи совпадения и освобождай игровое поле.',
+    image: './assets/hexa-sort.svg', url: './games/hexa-sort/', imageAlt: 'Цветные шестиугольники',
+    display: { referenceWidth: 1080, referenceHeight: 1920, maxWidth: null, maxHeight: null, fitMode: 'contain' }
+  }
 ];
 
 const grid = document.querySelector('#game-grid');
@@ -10,6 +20,38 @@ const stage = document.querySelector('#game-stage');
 const loading = document.querySelector('#loading');
 const playingTitle = document.querySelector('#playing-title');
 let activeGame = null;
+let resizeFrame = 0;
+
+function calculateGameSize(display, availableWidth, availableHeight) {
+  const referenceWidth = Number(display?.referenceWidth);
+  const referenceHeight = Number(display?.referenceHeight);
+  if (!(referenceWidth > 0) || !(referenceHeight > 0) || !(availableWidth > 0) || !(availableHeight > 0)) {
+    return { width: 0, height: 0 };
+  }
+
+  const maxWidthScale = Number(display.maxWidth) > 0 ? display.maxWidth / referenceWidth : Infinity;
+  const maxHeightScale = Number(display.maxHeight) > 0 ? display.maxHeight / referenceHeight : Infinity;
+  const scale = Math.min(availableWidth / referenceWidth, availableHeight / referenceHeight, maxWidthScale, maxHeightScale);
+  return { width: referenceWidth * scale, height: referenceHeight * scale };
+}
+
+function resizeActiveGame() {
+  const frame = stage.querySelector('iframe');
+  if (!frame || !activeGame) return;
+
+  const { width, height } = calculateGameSize(activeGame.display, stage.clientWidth, stage.clientHeight);
+  if (!width || !height) return;
+  frame.style.width = `${width}px`;
+  frame.style.height = `${height}px`;
+}
+
+function scheduleGameResize() {
+  if (resizeFrame) cancelAnimationFrame(resizeFrame);
+  resizeFrame = requestAnimationFrame(() => {
+    resizeFrame = 0;
+    resizeActiveGame();
+  });
+}
 
 function renderGames() {
   document.querySelector('#game-count').textContent = String(games.length).padStart(2, '0');
@@ -28,7 +70,7 @@ function launchGame(game) {
   activeGame = game;
   playingTitle.textContent = game.name.toUpperCase();
   loading.classList.remove('is-hidden');
-  // A fresh iframe is created for each launch so game state is reset on return.
+  // Create a fresh iframe on every launch so the game resets after returning.
   const frame = document.createElement('iframe');
   frame.title = game.name;
   frame.allow = 'fullscreen; gamepad; autoplay';
@@ -38,6 +80,8 @@ function launchGame(game) {
   stage.append(frame);
   player.hidden = false;
   document.body.classList.add('is-playing');
+  document.documentElement.classList.add('is-playing');
+  scheduleGameResize();
 }
 
 function returnToCatalog() {
@@ -45,6 +89,7 @@ function returnToCatalog() {
   if (frame) frame.remove();
   player.hidden = true;
   document.body.classList.remove('is-playing');
+  document.documentElement.classList.remove('is-playing');
   if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
   activeGame = null;
 }
@@ -60,4 +105,11 @@ document.querySelector('#fullscreen-button').addEventListener('click', () => {
   else target.requestFullscreen?.().catch(() => {});
 });
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && !player.hidden && !document.fullscreenElement) returnToCatalog(); });
+
+const resizeObserver = new ResizeObserver(scheduleGameResize);
+resizeObserver.observe(stage);
+window.addEventListener('resize', scheduleGameResize);
+window.addEventListener('orientationchange', scheduleGameResize);
+window.visualViewport?.addEventListener('resize', scheduleGameResize);
+document.addEventListener('fullscreenchange', scheduleGameResize);
 renderGames();

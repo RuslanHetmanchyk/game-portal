@@ -1,0 +1,39 @@
+:root {
+  --topbar-height: 78px;
+}
+
+.player {
+  inset: var(--topbar-height) 0 0;
+  background: var(--bg);
+}
+
+.game-stage,
+.loading {
+  background: var(--bg);
+}
+
+body.is-playing > .topbar {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 6;
+  visibility: visible;
+}
+
+html.is-playing,
+body.is-playing {
+  overflow: hidden;
+}
+
+.game-stage iframe {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  border: 0;
+  background: transparent;
+}
+
+@media (max-width: 700px) {
+  :root {
+    --topbar-height: 64px;
+  }
+}
