@@ -7,6 +7,12 @@
   background: var(--bg);
 }
 
+.player:fullscreen {
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
 .game-stage,
 .loading {
   background: var(--bg);

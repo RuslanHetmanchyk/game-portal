@@ -100,9 +100,8 @@ grid.addEventListener('click', event => {
 });
 document.querySelector('#back-button').addEventListener('click', returnToCatalog);
 document.querySelector('#fullscreen-button').addEventListener('click', () => {
-  const target = stage.querySelector('iframe') || stage;
-  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-  else target.requestFullscreen?.().catch(() => {});
+  const action = document.fullscreenElement ? document.exitFullscreen() : player.requestFullscreen?.();
+  if (action) action.then(scheduleGameResize).catch(scheduleGameResize);
 });
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && !player.hidden && !document.fullscreenElement) returnToCatalog(); });
 

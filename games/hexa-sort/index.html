@@ -118,6 +118,7 @@
                 };
 
               }).catch((message) => {
+                console.error("Unity WebGL initialization failed:", message);
                 alert(message);
               });
             };
