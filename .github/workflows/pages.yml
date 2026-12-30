@@ -23,7 +23,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir -p _site
-          cp index.html about.html styles.css player-layout.css app.js games.js about.js profile.js .nojekyll _site/
+          cp index.html about.html styles.css about.css player-layout.css app.js games.js about.js profile.js .nojekyll _site/
           cp -R assets games _site/
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v5
