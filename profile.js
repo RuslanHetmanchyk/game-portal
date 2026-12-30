@@ -2,8 +2,8 @@
 const profile = {
   name: 'Ruslan Hetmanchyk',
   title: 'Senior Unity Developer',
-  location: 'Warszawa, Poland',
-  intro: 'Senior Unity Developer with 7+ years of commercial experience building mobile games and interactive applications. Focused on scalable architecture, gameplay systems, performance optimization and Addressables pipelines. Experienced in leading cross-functional Unity teams, refactoring legacy codebases and integrating third-party SDKs.',
+  location: 'Warsaw, Poland',
+  intro: 'Building mobile games and interactive applications with 7+ years of commercial experience. Focused on scalable architecture, gameplay systems, performance optimization and Addressables pipelines.',
   cv: './assets/Ruslan-Hetmanchyk-CV.pdf',
   github: 'https://github.com/RuslanHetmanchyk',
   contacts: [
@@ -20,23 +20,23 @@ const profile = {
     { value: '−25%', label: 'UI draw calls in Survival RPG Last Outlander' }
   ],
   skills: [
-    { title: 'Programming & architecture', items: 'C#, Unity, OOP, SOLID, design patterns, modular architecture, ECS' },
-    { title: 'Dependency injection', items: 'VContainer, Zenject, UniRx' },
-    { title: 'Content pipeline', items: 'Addressables, asset management, content delivery, asset optimization, art-to-game integration' },
-    { title: 'Performance', items: 'Unity Profiler, CPU/GPU/memory optimization, draw call reduction' },
-    { title: 'SDK integration', items: 'Firebase, Meta SDK, Unity IAP, IronSource' },
-    { title: 'UI & animation', items: 'Unity UI, Unity Localization, DOTween, Feel, Spine, DragonBones' },
-    { title: 'Open source', items: 'NuGet, Unity Package Manager (UPM), API and library design' },
+    { title: 'Programming & Architecture', items: 'C#, Unity, OOP, SOLID, design patterns, modular architecture, ECS' },
+    { title: 'Dependency Injection & Reactive', items: 'VContainer, Zenject, UniRx' },
+    { title: 'Content Pipeline', items: 'Addressables, asset management, content delivery, asset optimization, art-to-game integration' },
+    { title: 'Performance Optimization', items: 'Unity Profiler, CPU/GPU/memory optimization, draw call reduction' },
+    { title: 'SDK & Integrations', items: 'Firebase, Meta SDK, Unity IAP, IronSource' },
+    { title: 'UI & Animation', items: 'Unity UI, Unity Localization, DOTween, Feel, Spine, DragonBones' },
+    { title: 'Open Source & Package Development', items: 'NuGet, Unity Package Manager (UPM), API and library design' },
     { title: 'Leadership', items: 'Team leadership, mentoring, code review, technical planning' },
-    { title: 'Platforms & tools', items: 'Android, iOS, Windows, Git, GitHub, GitLab' },
+    { title: 'Platforms & Tools', items: 'Android, iOS, Windows, Git, GitHub, GitLab' },
     { title: 'Languages', items: 'Russian (native), English (B1), Polish (B1)' }
   ],
   openSource: [
-    { title: 'Rula.Persistence', description: 'Modular .NET persistence framework with provider-based architecture for multiple storage backends, an async API and extensible serialization.', links: [
+    { title: 'Rula.Persistence', description: 'Modular persistence framework for .NET.', features: ['Provider-based architecture for multiple storage backends', 'Async API', 'Extensible serialization'], links: [
       { label: 'GitHub', url: 'https://github.com/RuslanHetmanchyk/Rula.Persistence' },
       { label: 'NuGet', url: 'https://www.nuget.org/packages/Rula.Persistence' }
     ] },
-    { title: 'Rula.Persistence.Unity', description: 'Unity adaptation distributed as a UPM package, with platform-independent storage, configurable serialization and an async API.', links: [
+    { title: 'Rula.Persistence.Unity', description: 'Unity adaptation distributed as a UPM package.', features: ['Platform-independent storage', 'Configurable serialization', 'Async API'], links: [
       { label: 'GitHub', url: 'https://github.com/RuslanHetmanchyk/Rula.Persistence.Unity' }
     ] }
   ],
@@ -65,6 +65,7 @@ const profile = {
         'Brought the crash rate down to 0% and improved performance and stability.'
       ] },
     { company: 'VIZOR', role: 'Unity Developer', period: '2022 – 2023',
+      projects: ['Zombie Journey', 'Adventure Islands', 'Emily’s Stories – Match Puzzle'],
       highlights: [
         'Zombie Journey (2023) — designed and implemented gameplay features, built UI and localization systems, refactored legacy systems and resolved production issues.',
         'Adventure Islands (2022–2023) — gameplay, UI and localization, IronSource Ads integration, legacy refactoring and stability improvements.',
