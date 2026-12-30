@@ -20,7 +20,7 @@ node server.js
 
 Разместите файлы Unity WebGL в отдельном каталоге games/<id>/ и укажите в url путь к стартовой странице. Не открывайте Unity через file://.
 
-Данные About Me редактируются в profile.js. В нём находятся представление, контакты, достижения, опыт, навыки и ссылки на open-source библиотеки. PDF резюме хранится в assets/Ruslan-Hetmanchyk-CV.pdf.
+Данные About Me редактируются в profile.js. После изменений запустите node about.js для обновления статической страницы. GitHub Actions делает это автоматически. В нём находятся представление, контакты, достижения, опыт, навыки и ссылки на open-source библиотеки. PDF резюме хранится в assets/Ruslan-Hetmanchyk-CV.pdf.
 
 ## GitHub Pages
 
