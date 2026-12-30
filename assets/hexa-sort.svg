@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480"><defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#252737"/><stop offset="1" stop-color="#11131a"/></linearGradient></defs><rect width="900" height="480" fill="url(#b)"/><circle cx="723" cy="117" r="170" fill="#41416b" opacity=".18"/><g stroke="#10121a" stroke-width="8"><path d="M257 120l43-25 43 25v49l-43 25-43-25z" fill="#d3f36b"/><path d="M343 169l43-25 43 25v49l-43 25-43-25z" fill="#f28d73"/><path d="M429 120l43-25 43 25v49l-43 25-43-25z" fill="#7bb8ff"/><path d="M515 169l43-25 43 25v49l-43 25-43-25z" fill="#b69aff"/><path d="M300 218l43-25 43 25v49l-43 25-43-25z" fill="#7bb8ff"/><path d="M386 267l43-25 43 25v49l-43 25-43-25z" fill="#d3f36b"/><path d="M472 218l43-25 43 25v49l-43 25-43-25z" fill="#f28d73"/></g><g fill="#fff" opacity=".45"><path d="M278 127l22-13 22 13-22 13z"/><path d="M364 176l22-13 22 13-22 13z"/><path d="M450 127l22-13 22 13-22 13z"/><path d="M536 176l22-13 22 13-22 13z"/></g><text x="42" y="54" fill="#d7d6e5" font-family="Arial,sans-serif" font-size="14" letter-spacing="5">SORT. STACK. SATISFY.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#343c37"/><stop offset="1" stop-color="#1b2220"/></linearGradient>
+    <pattern id="grid" width="56" height="48" patternUnits="userSpaceOnUse"><path d="M0 24 28 8 56 24 28 40z" fill="none" stroke="#a2b5a3" stroke-opacity=".09"/></pattern>
+    <g id="tile">
+      <path d="M0 40 70 80 140 40v21L70 101 0 61z" fill="currentColor"/>
+      <path d="M0 40 70 80v21L0 61z" fill="#121916" opacity=".29"/>
+      <path d="M70 80 140 40v21L70 101z" fill="#121916" opacity=".16"/>
+      <path d="M0 40 70 0 140 40 70 80z" fill="currentColor" stroke="#fff" stroke-opacity=".16" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M12 40 70 7 128 40" fill="none" stroke="#fff" stroke-opacity=".19" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="1200" height="560" fill="url(#bg)"/>
+  <rect width="1200" height="560" fill="url(#grid)"/>
+  <path d="M180 420 605 177 1040 425 613 570z" fill="#141b18" opacity=".5"/>
+  <g transform="translate(290 185)" color="#a6c76b"><use href="#tile" y="58"/><use href="#tile" y="38"/><use href="#tile" y="18"/><use href="#tile" y="-2"/></g>
+  <g transform="translate(445 100)" color="#b4a1db"><use href="#tile" y="58"/><use href="#tile" y="38"/><use href="#tile" y="18"/><use href="#tile" y="-2"/></g>
+  <g transform="translate(600 166)" color="#e2a38e"><use href="#tile" y="78"/><use href="#tile" y="58"/><use href="#tile" y="38"/><use href="#tile" y="18"/><use href="#tile" y="-2"/></g>
+  <g transform="translate(756 116)" color="#82b8c5"><use href="#tile" y="38"/><use href="#tile" y="18"/><use href="#tile" y="-2"/></g>
+  <g transform="translate(380 305)" color="#82b8c5"><use href="#tile" y="38"/><use href="#tile" y="18"/><use href="#tile" y="-2"/></g>
+  <g transform="translate(537 316)" color="#a6c76b"><use href="#tile" y="38"/><use href="#tile" y="18"/><use href="#tile" y="-2"/></g>
+  <g transform="translate(692 300)" color="#b4a1db"><use href="#tile" y="18"/><use href="#tile" y="-2"/></g>
+  <g transform="translate(855 262)" color="#e2a38e"><use href="#tile" y="18"/><use href="#tile" y="-2"/></g>
+</svg>

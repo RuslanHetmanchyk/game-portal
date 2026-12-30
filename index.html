@@ -3,52 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10100f">
-  <meta name="description" content="Game Portal — каталог браузерных игр.">
-  <title>PLAYROOM — игровой портал</title>
+  <meta name="theme-color" content="#171A19">
+  <meta name="description" content="PLAYROOM — игровая витрина проектов Unity.">
+  <title>PLAYROOM — игровая витрина</title>
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./player-layout.css">
+  <script src="./games.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="./" aria-label="PLAYROOM — главная"><span class="brand-mark">P</span> PLAYROOM<span class="brand-dot">.</span></a>
-    <div class="topbar-note"><span class="live-dot"></span> БРАУЗЕРНЫЕ ИГРЫ</div>
+    <div class="topbar-inner">
+      <a class="brand" href="./" aria-label="PLAYROOM — главная"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span>PLAYROOM<span class="brand-dot">.</span></span></a>
+      <nav class="navigation" aria-label="Основная навигация">
+        <a href="./" aria-current="page">Games</a>
+        <a href="./about.html">About Me</a>
+      </nav>
+    </div>
   </header>
-
-  <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span>01</span> ТВОЯ СЛЕДУЮЩАЯ ИГРА</p>
-        <h1 id="hero-title">Маленькая<br>пауза. <em>Большая</em><br>игра.</h1>
-        <p class="hero-description">Выбирай игру по настроению и запускай прямо здесь. Без установок и лишних вкладок.</p>
-        <a class="text-link" href="#games">СМОТРЕТЬ ИГРЫ <span>↘</span></a>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-        <div class="art-sun"></div><div class="art-block block-a"></div><div class="art-block block-b"></div><div class="art-block block-c"></div>
-        <div class="art-label">PLAY<br>YOUR<br>WAY<span>✳</span></div>
-        <div class="art-caption">NO DOWNLOAD<br>JUST PLAY <span>↗</span></div>
-      </div>
-    </section>
-
-    <section class="catalog" id="games" aria-labelledby="catalog-title">
-      <div class="section-heading"><div><p class="eyebrow"><span>02</span> КОЛЛЕКЦИЯ</p><h2 id="catalog-title">Выбирай свою</h2></div><p class="game-count"><span id="game-count">02</span> ИГРЫ</p></div>
-      <div class="game-grid" id="game-grid" aria-live="polite"></div>
-    </section>
+  <main class="showcase" id="showcase">
+    <div class="page-heading">
+      <div><p class="eyebrow"><span class="accent-line"></span> PORTFOLIO / UNITY</p><h1>Игровая витрина</h1></div>
+      <p class="heading-note">Проекты, в которые можно сыграть</p>
+    </div>
+    <div class="showcase-layout">
+      <aside class="library" aria-label="Каталог игр">
+        <div class="library-heading"><h2>Игры</h2><span class="count" id="game-count"></span></div>
+        <div class="game-list" id="game-list" role="group" aria-label="Выбор игры"></div>
+      </aside>
+      <section class="presentation" id="presentation" aria-label="Презентация игры">
+        <div class="slide-content" id="slide-content"></div>
+        <div class="slide-nav" id="slide-nav" role="group" aria-label="Экраны презентации"></div>
+      </section>
+    </div>
   </main>
-
   <section class="player" id="player" aria-label="Игровой экран" hidden>
     <div class="player-bar">
-      <button class="back-button" id="back-button" type="button"><span>←</span> КАТАЛОГ</button>
-      <div class="player-title"><span class="live-dot"></span><span id="playing-title">ИГРА</span></div>
-      <button class="fullscreen-button" id="fullscreen-button" type="button"><span>⛶</span> ПОЛНЫЙ ЭКРАН</button>
+      <button class="outline-button" id="back-button" type="button"><span aria-hidden="true">←</span> Каталог</button>
+      <strong id="playing-title"></strong>
+      <button class="outline-button" id="fullscreen-button" type="button"><span aria-hidden="true">⛶</span> <span class="fullscreen-label">Полный экран</span></button>
     </div>
     <div class="game-stage" id="game-stage">
-      <div class="loading" id="loading"><span class="loader"></span><span>ЗАГРУЖАЕМ ИГРУ</span></div>
+      <div class="loading" id="loading" role="status"><span class="loader"></span> Загружаем игру</div>
     </div>
+    <p class="player-message" id="player-message" role="status"></p>
   </section>
-
-  <footer><a class="brand footer-brand" href="./"><span class="brand-mark">P</span> PLAYROOM<span class="brand-dot">.</span></a><span>СОБРАНО ДЛЯ ХОРОШИХ ПАУЗ</span><span>© 2026</span></footer>
 </body>
 </html>

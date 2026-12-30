@@ -1,1 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480"><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#edb66e"/><stop offset="1" stop-color="#f2dc9d"/></linearGradient><linearGradient id="g" x2="0" y2="1"><stop stop-color="#b0bd65"/><stop offset="1" stop-color="#526746"/></linearGradient></defs><rect width="900" height="480" fill="url(#s)"/><circle cx="700" cy="128" r="60" fill="#f8e8b4"/><path d="M0 270Q180 170 370 270t320-8 210 15v203H0" fill="#879965"/><path d="M0 326Q210 225 418 320t300-10 182 5v165H0" fill="url(#g)"/><path d="M0 385q170-88 360 6t280-4 260-10v103H0" fill="#374f3b"/><path d="M200 325V220l110-80 110 80v105" fill="#f1e5c1"/><path d="M176 225l134-105 134 105" fill="none" stroke="#754d36" stroke-width="24" stroke-linejoin="round"/><path d="M276 325v-79h68v79" fill="#b5794d"/><path d="M488 331V268l70-54 70 54v63" fill="#d6bb84"/><path d="M474 272l84-67 84 67" fill="none" stroke="#756047" stroke-width="15"/><g fill="#536a41"><path d="M90 324q-9-84 29-111 36 25 24 111"/><path d="M760 326q-7-92 33-120 43 30 29 120"/></g><g fill="#e6c46e"><circle cx="144" cy="392" r="6"/><circle cx="171" cy="375" r="5"/><circle cx="657" cy="405" r="6"/><circle cx="683" cy="385" r="5"/></g><text x="42" y="54" fill="#fff9e9" font-family="Arial,sans-serif" font-size="14" letter-spacing="5">A QUIET LITTLE FARM</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e7ae78"/><stop offset="1" stop-color="#f4d8a1"/></linearGradient>
+    <g id="tree"><path d="M-5 5v-55h10V5z" fill="#79563c"/><path d="M0-110c-25 0-42 23-39 44-17 20 1 43 23 43 18 10 43 2 47-17 22-18 9-45-10-49-2-14-10-21-21-21z" fill="#647f4e"/><path d="M-30-63c5-22 19-38 36-39-21-15-45 8-44 35z" fill="#86a05d"/></g>
+    <g id="crop"><path d="M0 0v-22m0 14c-13 0-17-8-17-15 10 0 16 6 17 15zm0-6c0-11 7-16 17-17-1 10-7 16-17 17z" fill="#94ac61" stroke="#6b854b" stroke-width="2"/></g>
+  </defs>
+  <rect width="1200" height="560" fill="url(#sky)"/>
+  <circle cx="925" cy="111" r="52" fill="#fae6b5"/>
+  <g fill="#f7dbad" opacity=".8"><path d="M90 95q24-18 54-7 23-31 56-8 22-4 36 15z"/><path d="M440 60q20-16 43-7 20-23 45-6 28-2 43 13z"/></g>
+  <path d="M0 267q150-100 315-34t287-12 312 4 286-22v357H0z" fill="#a5a16b"/>
+  <path d="M0 308q170-103 360-42t340-4 320 12 180-15v301H0z" fill="#84945d"/>
+  <path d="M0 365q200-99 386-47t343 2 289-7 182 7v240H0z" fill="#657d4b"/>
+  <path d="M0 426q205-81 465-33t419-17 316-13v197H0z" fill="#536b43"/>
+  <path d="M0 514q270-135 535-100t665-18v164H0z" fill="#748a50"/>
+  <path d="M0 535q240-137 530-111l-16 13Q266 427 45 560H0zm160 25q170-120 383-126l-3 13q-160 10-309 113zm185 0q106-100 206-110l7 13q-81 18-143 97zm168 0 58-95 17 5-28 90z" fill="#9ba861"/>
+  <g transform="translate(310 321)">
+    <path d="M-89 0v-91l88-62 91 62V0z" fill="#d2a06c"/>
+    <path d="M-89-91-1-153 90-91v13L-1-137-89-77z" fill="#76553d"/>
+    <path d="M-105-91-1-168 108-91 95-79-1-148-94-78z" fill="#895e42"/>
+    <path d="M-24 0v-61h48V0z" fill="#79523a"/><path d="M-20-57 20-4m0-53L-20-4" stroke="#bc8656" stroke-width="5"/>
+    <path d="M-69-62h25v25h-25zm113 0h25v25H44z" fill="#f0d7a2"/>
+  </g>
+  <use href="#tree" x="125" y="325"/><use href="#tree" x="1050" y="322"/><use href="#tree" x="1111" y="330" transform="translate(200 66) scale(.82)"/>
+  <g><use href="#crop" x="90" y="510"/><use href="#crop" x="133" y="493"/><use href="#crop" x="181" y="474"/><use href="#crop" x="231" y="461"/><use href="#crop" x="286" y="449"/><use href="#crop" x="347" y="442"/><use href="#crop" x="244" y="538"/><use href="#crop" x="293" y="512"/><use href="#crop" x="341" y="489"/><use href="#crop" x="389" y="472"/></g>
+</svg>

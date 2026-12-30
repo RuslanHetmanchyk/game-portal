@@ -40,14 +40,14 @@ body {
   margin: 0;
   overflow: hidden;
   border-radius: 999px;
-  background: #34352d;
+  background: #353C37;
 }
 
 #unity-progress-bar-full {
   height: 100%;
   margin: 0;
   border-radius: inherit;
-  background: #d2f36b;
+  background: #B6F542;
   transition: width 120ms linear;
 }
 
